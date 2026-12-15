@@ -1,0 +1,8 @@
+  Full Name  ,Email Address,Status,Start Date
+"  Priya   Sharma  ", PRIYA@EXAMPLE.TEST ,screen,2027-01-05
+Omar Patel,omar@example.test,INTERVIEWING,2027-01-08
+Priya Duplicate,priya@example.test,offer,2027-01-06
+Missing Email,no-at-sign,new,2027-01-06
+Invalid Date,invalid-date@example.test,new,Next Monday
+Unknown Stage,unknown-stage@example.test,teleported,2027-01-07
+"Asha Rao", ASHA@EXAMPLE.TEST,applied,2027-01-03
